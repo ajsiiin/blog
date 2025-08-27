@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Building a no-build static blog</title>
+    <meta name="description" content="Notes on the simple, dependency-free blog scaffold." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/">My Tech Blog</a>
+        <nav class="nav">
+          <a href="/index.html">Home</a>
+          <a href="/archive.html">Archive</a>
+          <a href="/about.html">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container post-content">
+      <h1>Building a no-build static blog</h1>
+      <div class="meta">2025-01-02 · web, javascript</div>
+      <p>This blog is intentionally simple: plain HTML, CSS, and a small bit of JavaScript. No bundler, no runtime. Posts are HTML files; the homepage and archive are rendered on the client from a tiny manifest.</p>
+      <h2>Why</h2>
+      <ul>
+        <li>Fast to deploy anywhere (GitHub Pages, Netlify, S3)</li>
+        <li>Low maintenance and highly portable</li>
+        <li>Good baseline before adding a generator later</li>
+      </ul>
+      <h2>Next</h2>
+      <ul>
+        <li>Add RSS/Atom feed</li>
+        <li>Set up an optional Markdown-to-HTML step</li>
+        <li>Integrate analytics (privacy-friendly)</li>
+      </ul>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> [Your Name]. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="/assets/js/main.js"></script>
+  </body>
+  </html>
+
