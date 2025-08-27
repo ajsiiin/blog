@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Tech Blog — Preview</title>
+    <style>
+      :root { --bg:#0b0f14; --panel:#0f1520; --text:#e6edf3; --muted:#9fb0c0; --brand:#4aa3ff; --accent:#15bd76; --border:#1f2a37; }
+      *{box-sizing:border-box}html,body{height:100%}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+      .container{width:100%;max-width:960px;padding:0 16px;margin:0 auto}
+      .site-header{position:sticky;top:0;background:rgba(11,15,20,.8);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);z-index:50}
+      .header-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+      .brand{font-weight:700;color:var(--text);text-decoration:none}
+      .nav a{color:var(--muted);margin-left:16px;text-decoration:none}
+      .nav a:hover{color:var(--text)}
+      .intro{padding:32px 0 8px}.intro h1{margin:0 0 8px;font-size:28px}.intro p{margin:0;color:var(--muted)}
+      .controls{display:flex;gap:12px;padding:16px 0}
+      .search{flex:1;padding:10px 12px;background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:8px}
+      .tags{display:flex;flex-wrap:wrap;gap:8px}
+      .tag{padding:6px 10px;background:var(--panel);color:var(--muted);border:1px solid var(--border);border-radius:999px}
+      .tag.active{color:var(--text);border-color:var(--brand)}
+      .post-list{display:grid;grid-template-columns:1fr;gap:12px;padding:8px 0 32px}
+      .post{padding:16px;background:var(--panel);border:1px solid var(--border);border-radius:12px}
+      .post h2{margin:0 0 6px;font-size:20px}.post .meta{color:var(--muted);font-size:14px}.post .tags{margin-top:8px}
+      .site-footer{border-top:1px solid var(--border);margin-top:40px}
+      .site-footer .container{padding:24px 16px;color:var(--muted)}
+      @media(min-width:700px){.post-list{grid-template-columns:repeat(2,1fr)}}
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">My Tech Blog</a>
+        <nav class="nav">
+          <a href="#">Home</a>
+          <a href="#">Archive</a>
+          <a href="#">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="intro">
+        <h1>Hi, I'm [Your Name]</h1>
+        <p>Personal tech blog: projects, notes, debugging stories, and discoveries.</p>
+      </section>
+
+      <section class="controls">
+        <input class="search" type="search" placeholder="Search posts..." aria-label="Search posts" />
+        <div class="tags" aria-label="Filter by tag">
+          <span class="tag active">All</span>
+          <span class="tag">web</span>
+          <span class="tag">javascript</span>
+          <span class="tag">infra</span>
+          <span class="tag">meta</span>
+        </div>
+      </section>
+
+      <section class="post-list">
+        <article class="post">
+          <h2>Hello, World — Kicking off the blog</h2>
+          <div class="meta">Jan 1, 2025</div>
+          <p>First post outlining goals and what to expect.</p>
+          <div class="tags"><span class="tag">meta</span><span class="tag">intro</span></div>
+        </article>
+        <article class="post">
+          <h2>Building a no-build static blog</h2>
+          <div class="meta">Jan 2, 2025</div>
+          <p>How this simple, dependency-free blog scaffold works.</p>
+          <div class="tags"><span class="tag">web</span><span class="tag">javascript</span></div>
+        </article>
+        <article class="post">
+          <h2>Scaling cron jobs on Kubernetes</h2>
+          <div class="meta">Dec 14, 2024</div>
+          <p>Patterns for idempotency, retries, and observability at scale.</p>
+          <div class="tags"><span class="tag">infra</span><span class="tag">kubernetes</span></div>
+        </article>
+        <article class="post">
+          <h2>Notes on efficient code reviews</h2>
+          <div class="meta">Nov 3, 2024</div>
+          <p>Small habits that compound into faster, safer merges.</p>
+          <div class="tags"><span class="tag">process</span></div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 [Your Name]. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+  </html>
+
